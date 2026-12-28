@@ -56,6 +56,13 @@ Get a parent's OK first.
 - **Laptop:** install it the same way, choose **The tutor's**, and enter the pairing code.
 - **Phone:** in this repository, go to **Settings > Pages**, deploy from the `main` branch, then open the web address it gives you and enter the pairing code. The page is public, but useless without the code. Never put the code in this repository.
 
+## Staying safe
+
+- Treat the pairing code like a password. Anyone who has it can open pages on the student's computer.
+- If the code gets out, click the extension's icon on the student's computer and choose **Make a new code**. The old one stops working right away.
+- Don't put a pairing code or a student's name in this repository, its issues or screenshots.
+- On a shared computer, choose **Disconnect this page** when you're done.
+
 ## Good to know
 
 - The student's computer must be on, with Chrome open. Anything sent in the last 15 minutes opens when it reconnects.
