@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Pull It Up",
+  "version": "1.0.0",
+  "description": "Opens the practice page your tutor sends.",
+  "minimum_chrome_version": "116",
+  "permissions": ["storage", "alarms", "notifications"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Pull It Up" },
+  "icons": { "128": "icon.png" }
+}

@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Pull It Up</title><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><link rel="stylesheet" href="style.css"></head><body><main>
+<form id="pair" hidden><h1>Connect to his computer</h1><p>Enter the pairing code shown on the student's computer.</p>
+<label for="codeIn">Pairing code</label><input id="codeIn" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX-XXXX"><p class="bad" id="pairError" role="alert"></p><button class="go">Connect</button></form>
+<div id="app" hidden><h1>What should he work on?</h1><p id="status" role="status">Ready to send.</p>
+<form id="topicForm"><label for="topic">Topic or link</label><input id="topic" autocomplete="off" placeholder="8th grade geometry"><p class="dim" id="preview"></p>
+<label for="note">Note for him (optional)</label><input id="note" maxlength="150" autocomplete="off" placeholder="Do problems 1–10">
+<div class="row"><button class="go">Open on his computer</button><button type="button" id="save">Save as a button</button></div></form>
+<h2>One-tap buttons</h2><div id="buttons"></div>
+<h2>Send your own problems</h2><form id="textForm"><p class="dim">Paste problems from ChatGPT, Claude or DeepSeek. Leave out the answer key.</p>
+<label for="title">Title</label><input id="title" maxlength="80" placeholder="Pythagorean theorem practice"><label for="text">Problems</label><textarea id="text"></textarea><p class="dim" id="room"></p><button class="go">Show on his computer</button></form>
+<h2>Pairing</h2><button id="unpair">Disconnect this page</button></div>
+</main><script src="shared.js"></script><script src="library.js"></script><script src="tutor.js"></script></body></html>
