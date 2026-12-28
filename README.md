@@ -2,6 +2,46 @@
 
 Send a practice page from your phone or laptop, and it opens on your student's computer.
 
+Built for tutors: instead of telling a student which site to find, you type a topic, paste a link or tap a button, and the work appears on their screen.
+
+## What it looks like
+
+**1. You pick what to work on.** Type a topic or paste a link, add a note if you like, and send.
+
+<img src="docs/tutor-send.png" width="320" alt="The tutor's page, with a topic, a note, one-tap buttons and a message saying the last page is open on the student's computer">
+
+**2. Or send your own problems.** Paste in problems from ChatGPT, Claude or DeepSeek.
+
+<img src="docs/tutor-problems.png" width="320" alt="The form for pasting your own practice problems">
+
+**3. It opens on the student's computer.** Your page then tells you it's open.
+
+<img src="docs/student-practice.png" width="640" alt="Three Pythagorean theorem problems shown on the student's computer">
+
+**The student's computer is set up once,** with a pairing code that links it to you. The code below is only an example.
+
+<img src="docs/student-setup.png" width="640" alt="The student's setup page, with a pairing code and Pause, Make a new code and Start over buttons">
+
+## How it works
+
+```mermaid
+sequenceDiagram
+    participant T as Tutor's page
+    participant R as Relay (ntfy.sh)
+    participant S as Student's Chrome extension
+    S->>R: Waits for messages
+    T->>R: Sends an encrypted message
+    R->>S: Passes it along
+    S->>S: Opens the page in a new tab
+    S->>R: Sends back "opened"
+    R->>T: "It's open on his computer"
+```
+
+1. **Pairing.** The student's extension makes a random code. You enter it once on your page. The code sets which channel both sides use and encrypts every message.
+2. **Choosing the page.** A link opens as is. A topic with a starter page, such as geometry, opens that page. Any other topic opens a Khan Academy search.
+3. **Sending.** Your page encrypts the message and hands it to the relay. The relay can't read it, and the extension ignores anything not made with your code.
+4. **Opening.** The extension opens the page, shows your note as a notification, and reports back. If nothing comes back within 15 seconds, your page tells you.
+
 ## Set up the student's computer
 
 1. On this page, choose **Code > Download ZIP** and unzip it. Keep the folder somewhere it won't be deleted.
